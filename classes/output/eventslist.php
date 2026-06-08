@@ -69,12 +69,21 @@ class eventslist implements renderable, templatable {
     public $eventstable = '';
 
     /**
+     * Custom entity name shown in the count label (e.g. "Nachrichten").
+     *
+     * @var string
+     */
+    public $countlabelentity = '';
+
+    /**
      * If there are no eventnames specified, we will get all of them for this plugin.
      *
      * @param int $id
      * @param array $eventnames
+     * @param string $countlabelentity Optional entity name for the count label.
      */
-    public function __construct(int $id = 0, array $eventnames = []) {
+    public function __construct(int $id = 0, array $eventnames = [], string $countlabelentity = '') {
+        $this->countlabelentity = $countlabelentity;
 
         global $DB;
 
@@ -128,6 +137,7 @@ class eventslist implements renderable, templatable {
         return [
             'eventlist' => $this->eventlist,
             'eventstable' => $this->eventstable,
+            'countlabelentity' => $this->countlabelentity,
         ];
     }
 }

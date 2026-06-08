@@ -42,3 +42,23 @@
     {{{eventstable}}}
 </div>
 </div>
+{{#countlabelentity}}
+{{#js}}
+require([], function() {
+    var entity = '{{countlabelentity}}';
+    var container = document.getElementById('showEventList');
+    if (!container) {
+        return;
+    }
+    function replaceLabel() {
+        var label = container.querySelector('.wb-records-count-label');
+        if (label && label.innerHTML.indexOf(entity) === -1) {
+            label.innerHTML = label.innerHTML.replace(/(\d+\s+\S+\s+\d+)\s+\S+(\s+\S+)/, '$1 ' + entity + '$2');
+        }
+    }
+    var observer = new MutationObserver(replaceLabel);
+    observer.observe(container, {childList: true, subtree: true});
+    replaceLabel();
+});
+{{/js}}
+{{/countlabelentity}}
