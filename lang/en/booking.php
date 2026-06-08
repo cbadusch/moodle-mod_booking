@@ -3057,6 +3057,7 @@ $string['tasksendremindermails'] = 'Booking: Send reminder mails';
 $string['teacher'] = 'Teacher';
 $string['teacherdescription'] = 'Description';
 $string['teachernotfound'] = 'Teacher could not be found or does not exist.';
+$string['teacherhourslabel'] = 'Hours';
 $string['teacherpageshiddenbookingids'] = 'Booking instances to be hidden on teacher pages';
 $string['teacherpagevisibilitymode'] = 'Assigned teachers\' visibility of hidden options on their own teacher page';
 $string['teacherpagevisibilitymode:both'] = 'On their own teacher page, assigned teachers may see fully invisible and direct-link-only options';

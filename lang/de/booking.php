@@ -2925,6 +2925,7 @@ $string['tasksendremindermails'] = 'Booking: Erinnerungs-Mails versenden';
 $string['teacher'] = 'Trainer:in';
 $string['teacherdescription'] = 'Beschreibung';
 $string['teachernotfound'] = 'Trainer:in konnte nicht gefunden werden oder existiert nicht.';
+$string['teacherhourslabel'] = 'Stunden';
 $string['teacherpageshiddenbookingids'] = 'Buchungsinstanzen, die auf Trainer:innen-Seiten nicht angezeigt werden sollen';
 $string['teacherpagevisibilitymode'] = 'Sichtbarkeit versteckter Optionen für zugewiesene Trainer:innen auf dem eigenen Trainerprofil';
 $string['teacherpagevisibilitymode:both'] = 'Auf dem eigenen Trainerprofil können zugewiesene Trainer:innen vollständig unsichtbare und nur über direkten Link sichtbare Optionen sehen';
